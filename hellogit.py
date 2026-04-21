@@ -1,2 +1,2 @@
-print("Hello git")
-print("¿Hola curso?")
+print("Ahora estoy editando el fichero")
+print("¿New hellogit?")
